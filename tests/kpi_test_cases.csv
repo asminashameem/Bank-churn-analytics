@@ -1,0 +1,7 @@
+scenario,customers,overall_churn_rate_%,high_value_customers,high_value_churn_rate_%,engagement_drop_pp,high_value_ratio_vs_overall,geo_risk_index_France,geo_risk_index_Germany,geo_risk_index_Spain
+All customers,10000,20.37,3191,24.1617,12.5818,1.1861,79.3067,159.2695,81.8527
+Germany only,2509,32.4432,1248,31.5705,17.3606,1.5499,,159.2695,
+Women only,4543,25.0715,1411,29.4826,13.9678,1.4474,99.8772,184.3514,104.1341
+Age 46-60,1647,51.1233,549,55.0091,33.012,2.7005,224.8129,330.5384,199.5904
+Inactive members,4849,26.8509,1569,31.2301,,1.5331,103.735,201.6618,114.6178
+"Germany, 46-60, inactive",276,80.7971,133,79.6992,,3.9126,,396.6475,
